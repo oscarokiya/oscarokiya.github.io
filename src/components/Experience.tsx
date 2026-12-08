@@ -5,23 +5,24 @@ import { Button } from "@/components/ui/button";
 import { Download, Trophy } from "lucide-react";
 
 export const Experience = () => {
-  const [visibleWinsIndex, setVisibleWinsIndex] = useState(null);
+  const [visibleWinsIndex, setVisibleWinsIndex] = useState(0);
 
   const experiences = [
     {
-      title: "Senior DevOps Engineer (Acting Infrastructure Solution Architect)",
+      title: "Senior DevOps Engineer",
       company: "4G Capital, Nairobi",
       period: "Mar 2022 – Present",
-      description: "Co-lead architect on two end-to-end infrastructure modernisation programmes for fintech systems serving 800,000+ customers.",
-      technologies: ["GCP", "AWS", "Terraform", "Cloud Run", "Kubernetes", "OpenSearch"],
+      description: "Platform, delivery and cloud infrastructure for a fintech lender serving 800,000+ customers: 85 production services and 53 jobs on GCP Cloud Run.",
+      technologies: ["GCP", "AWS", "Terraform", "Cloud Run", "GitHub Actions", "Apigee", "OpenSearch"],
       wins: [
-        "Scoped and co-led two modernisation programmes: AWS ECS to serverless (AWS SAM/CloudFormation), then a full cross-cloud migration to GCP Cloud Run with Terraform, cutting cloud costs by 30% and eliminating manual (ClickOps) changes.",
-        "Accelerated software delivery by 50% with a unified CI/CD architecture across AWS and GCP and a shift from GitFlow to trunk-based development.",
-        "Designed a payment validation solution that reduced reconciliation errors by 90%.",
-        "Architected a high-concurrency messaging platform delivering to 200,000+ customers within a 5-minute window, with capacity planning and cost-per-broadcast reporting.",
-        "Built the platform observability practice from scratch: SLIs, SLOs, SLAs, DORA metrics and OpenSearch dashboards that inform capacity planning.",
-        "Introduced Terraform Cloud so every infrastructure change is reviewed, versioned and audited.",
-        "Mentored 4 junior engineers, improving onboarding speed by 40%."
+        "Built a self-service infrastructure platform: versioned Terraform modules generated from a per-service spec, an OPA/Conftest policy that only allows approved modules, and a least-privilege deployer identity through Workload Identity Federation. 33 services run on it; I moved 15 of them with no resources recreated.",
+        "After the move to trunk-based development with reusable GitHub Actions and Cloud Deploy pipelines, production deployments rose 5x (~19 to ~93 a month) and the change failure rate fell from 17% to under 2%.",
+        "Built the infrastructure for our AWS serverless platform (Lambda, DynamoDB, API Gateway), helped plan the AWS-to-GCP migration, and delivered infrastructure and CI/CD for migrating services. Moved production for 24 services to GCP africa-south1.",
+        "Designed payment validation workflows on Mambu Process Orchestrator, later carried into the Cloud Run platform. Built the M-Pesa C2B callback gateway and co-built the payment idempotency control that prevents double settlement.",
+        "Built a self-service bulk SMS tool (FastAPI on Cloud Run) that lets 9 operations staff send ~760k SMS a month at 99.6% success without engineering involvement.",
+        "Delivered CI/CD for all 68 Apigee X API proxies, with shared token-verification policies and Terraform-managed configuration.",
+        "Built SLO and incident dashboards in OpenSearch, delivered the release pipeline for a Dataflow audit pipeline handling ~800k events a day, and routed Security Command Center findings to engineering.",
+        "Mentored 4 junior DevOps engineers, wrote a 24-week mentorship curriculum, and designed the SRE hiring take-home assessment."
       ]
     },
     {
@@ -32,7 +33,7 @@ export const Experience = () => {
       technologies: ["AWS", "ECS", "Terraform", "Vault", "Consul", "PostgreSQL"],
       wins: [
         "Consolidated multi-region infrastructure (N. Virginia and Oregon into Ireland) and introduced CloudFront, cutting latency by 75% and infrastructure spend by 40%.",
-        "Migrated all services from EC2 to AWS ECS, standardising deployments and automating rollbacks.",
+        "Migrated all services from EC2 to AWS ECS, standardising deployments.",
         "Configured HashiCorp Vault and Consul for secrets management and service discovery, and adopted Terraform for all provisioning.",
         "Migrated PostgreSQL from self-managed EC2 to AWS RDS with replication, and consolidated client VPN connectivity."
       ]

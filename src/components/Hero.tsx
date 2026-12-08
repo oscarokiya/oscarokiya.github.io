@@ -28,14 +28,15 @@ export const Hero = () => {
             Hi, My name is <span className="text-primary">Oscar Okiya</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-4">
-            Cloud Infrastructure Engineer & Acting Solution Architect
+            Senior DevOps Engineer · Platform Engineering · GCP & AWS
           </p>
           <p className="text-lg text-primary/80 font-medium mb-8">
-            Cloud platforms that cost less to run and ship faster
+            Self-service platforms that let teams ship faster and safer
           </p>
           <p className="text-lg text-muted-foreground mb-12 max-w-2xl mx-auto">
-            5+ years in fintech: I co-led an AWS-to-GCP migration that cut cloud costs by 30%,
-            sped up software delivery by 50%, and run platforms serving 800,000+ customers. Three-times AWS certified.
+            5+ years in fintech, building the platform behind 85 production services for 800,000+ customers.
+            33 services run on my self-service Terraform platform, and production deploys rose 5x while
+            failed rollouts fell from 17% to under 2%. Three-times AWS certified.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">

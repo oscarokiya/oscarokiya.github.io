@@ -8,19 +8,19 @@ export const About = () => {
       icon: Cloud,
       title: "Cloud Migration & Cost",
       description: "Moving workloads between AWS and GCP, or from VMs to containers and serverless, planned around risk and rolled out with Terraform.",
-      result: "Cut cloud costs by 30% in an AWS-to-GCP migration",
+      result: "Moved production for 24 services to GCP africa-south1",
     },
     {
       icon: GitBranch,
       title: "Delivery & Infrastructure as Code",
-      description: "CI/CD across clouds, trunk-based development and Terraform Cloud, so every infrastructure change is reviewed, versioned and audited.",
-      result: "Shipped software 50% faster",
+      description: "Reusable CI/CD pipelines, trunk-based development and versioned Terraform modules behind a policy check, so every infrastructure change is reviewed and audited.",
+      result: "5x production deploys; failed rollouts 17% → under 2%",
     },
     {
       icon: Activity,
       title: "Reliability & Observability",
-      description: "SLIs, SLOs, DORA metrics and dashboards that show how a platform is really performing and where capacity is needed next.",
-      result: "Messaging to 200,000+ customers within 5 minutes",
+      description: "SLIs, SLOs, delivery metrics and dashboards that show how a platform is really performing, plus release pipelines that check health after every deploy.",
+      result: "Release pipeline for ~800k audit events a day",
     },
   ];
 
